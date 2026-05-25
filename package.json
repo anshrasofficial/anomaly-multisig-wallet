@@ -1,0 +1,19 @@
+{
+  "name": "anomaly-multisig-wallet",
+  "version": "1.0.0",
+  "description": "Multi-signature smart wallet that raises signer requirements when anomaly thresholds are triggered.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "demo": "hardhat run scripts/demo.js --network localhost",
+    "balance:sepolia": "hardhat run scripts/check-balance.js --network sepolia",
+    "app": "node scripts/static-server.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.19"
+  }
+}

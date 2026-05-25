@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+.env
+.DS_Store
+.hardhat-appdata/
+.hardhat-localappdata/
+server.log
+server.err.log
+.agents/
+skills-lock.json
